@@ -2,7 +2,7 @@ Time: [Tuesday, 28 May 2019 at 21:00:00 UTC](https://www.timeanddate.com/worldcl
 Location: https://zoom.us/j/9434606083  
 
 Moderator: Damien Irving  
-Attendees:  
+Note taker: Madeleine Bonsma-Fisher  
 Apologies: Joel Ostblom, Charlotte Wickham, Elizabeth Wickes, Kate Hertweck
 
 ## Agenda
@@ -14,12 +14,6 @@ Apologies: Joel Ostblom, Charlotte Wickham, Elizabeth Wickes, Kate Hertweck
     -   [#69](https://github.com/merely-useful/merely-useful.github.io/issues/69): adopt outline for intermediate material in [#64](https://github.com/merely-useful/merely-useful.github.io/pull/64)
     -   [#75](https://github.com/merely-useful/merely-useful.github.io/issues/75): cover defensive programming in novice lessons, leave unit testing to intermediate lessons
 4. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Adiscussion)
-    -   [#76](https://github.com/merely-useful/merely-useful.github.io/issues/76): use wiki for meetings
-    -   [#67](https://github.com/merely-useful/merely-useful.github.io/issues/67): dog registration data set
-    -   [#77](https://github.com/merely-useful/merely-useful.github.io/issues/77): functional programming in R
-    -   [#70](https://github.com/merely-useful/merely-useful.github.io/issues/70): cover SQL?
-    -   [#71](https://github.com/merely-useful/merely-useful.github.io/issues/71): cover regular expressions?
-    -   [#72](https://github.com/merely-useful/merely-useful.github.io/issues/72): cover JSON?
 5. Next steps
     -   Select moderator for next meeting
     -   Start writing!
