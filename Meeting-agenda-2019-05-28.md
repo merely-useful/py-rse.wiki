@@ -20,8 +20,6 @@ Apologies: Joel Ostblom, Charlotte Wickham, Elizabeth Wickes, Kate Hertweck
 
 ## Minutes
 
-## Meeting notes
-
 - Attendees: 
   - Madeleine Bonsma-Fisher (note taker)
   - Luke Johnston
