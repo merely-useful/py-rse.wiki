@@ -1,6 +1,7 @@
 Time: [Tuesday, 28 May 2019 at 21:00:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2019&month=5&day=28&hour=21&min=0&sec=0&p1=250&p2=234&p3=396&p4=69)  
 Location: https://zoom.us/j/9434606083  
 
+Moderator: Damien Irving
 Apologies: Joel Ostblom, Charlotte Wickham, Elizabeth Wickes, Kate Hertweck
 
 ## Agenda
