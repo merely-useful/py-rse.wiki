@@ -2,6 +2,7 @@ Time: [Tuesday, 28 May 2019 at 21:00:00 UTC](https://www.timeanddate.com/worldcl
 Location: https://zoom.us/j/9434606083  
 
 Moderator: Damien Irving  
+Attendees:  
 Apologies: Joel Ostblom, Charlotte Wickham, Elizabeth Wickes, Kate Hertweck
 
 ## Agenda
