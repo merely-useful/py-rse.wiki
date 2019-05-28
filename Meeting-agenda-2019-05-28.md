@@ -11,6 +11,7 @@ Apologies: Joel Ostblom, Charlotte Wickham, Elizabeth Wickes, Kate Hertweck
     -   [#68](https://github.com/merely-useful/merely-useful.github.io/issues/68): adopt outline for novice material in [#63](https://github.com/merely-useful/merely-useful.github.io/pull/63)
     -   [#69](https://github.com/merely-useful/merely-useful.github.io/issues/69): adopt outline for intermediate material in [#64](https://github.com/merely-useful/merely-useful.github.io/pull/64)
     -   [#75](https://github.com/merely-useful/merely-useful.github.io/issues/75): cover defensive programming in novice lessons, leave unit testing to intermediate lessons
+    - [#8](https://github.com/merely-useful/merely-useful.github.io/issues/8): adopt these learner personas
 4. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Adiscussion)
     -   [#76](https://github.com/merely-useful/merely-useful.github.io/issues/76): use wiki for meetings
     -   [#67](https://github.com/merely-useful/merely-useful.github.io/issues/67): dog registration data set
