@@ -7,6 +7,7 @@ Location: https://zoom.us/j/9434606083
 2. Overview of progress to date
 3. [Proposals](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Aproposal)
 4. Any [discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Adiscussion) that people would like to talk about
+5. Next steps
 
 
 
