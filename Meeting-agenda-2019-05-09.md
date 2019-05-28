@@ -1,4 +1,4 @@
--   Time: 10:00-10:45 Eastern on 2019-05-08
+-   Time: 10:00-10:45 Eastern on 2019-05-09
 -   Moderator: Madeleine Bonsma-Fisher
 
 ## Attendance
