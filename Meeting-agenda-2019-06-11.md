@@ -9,7 +9,13 @@
 1. Introductions
 2. Overview of progress to date: Updates on exercise writing
 3. [Proposals](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Aproposal)
+    - [#75](../../issues/75) Confirm and close issue.
+    - [#8](../../issues/8) Create file of personas and merge in?
 4. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Adiscussion)
+    - [#84](../../issues/84) Confirm and close regarding file naming
+    - [#77](../../issues/77) Functional programming or at least covering map?
+    - Include [#70](../../issues/70), [#71](../../issues/71), and [#72](../../issues/72) in intermediate material?
+    - [#67](../../issues/67) Use dog dataset for one of the practice datasets for novice course?
 5. Next steps
     - Select moderator for next meeting
 
