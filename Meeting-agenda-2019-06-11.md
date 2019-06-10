@@ -16,7 +16,8 @@
     - [#77](../../issues/77) Functional programming or at least covering map?
     - Include [#70](../../issues/70), [#71](../../issues/71), and [#72](../../issues/72) in intermediate material?
     - [#67](../../issues/67) Use dog dataset for one of the practice datasets for novice course?
-5. Next steps
+5. Discuss and set some timelines/milestones for each course.
+6. Next steps
     - Select moderator for next meeting
 
 ## Minutes
