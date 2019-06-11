@@ -18,7 +18,10 @@
     - [#84](../issues/84) Confirm and close regarding file naming
     - [#77](../issues/77) Functional programming or at least covering map?
     - Include [#70](../issues/70), [#71](../issues/71), and [#72](../issues/72) in intermediate material?
-    - [#67](../issues/67) Use dog dataset for one of the practice datasets for novice course?
+    - Which datasets are we using in the novice course?
+      - [#67](../issues/67) Dog dataset
+      - [#78](../issues/78) Carbon dioxide
+      - Others? 
 5. Discuss and set some timelines/milestones for each course (decide by next meeting?)
 6. Commentary/discussion: See [#115](../issues/115).
 7. Next steps
