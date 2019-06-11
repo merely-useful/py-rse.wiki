@@ -3,7 +3,7 @@ Location: https://zoom.us/j/9434606083
 
 Moderator: Damien Irving  
 Note taker: Madeleine Bonsma-Fisher  
-Apologies: Joel Ostblom, Charlotte Wickham, Elizabeth Wickes, Kate Hertweck
+Apologies: Joel Ostblom, Charlotte Wickham, Elizabeth Wickes, Kate Hertweck, Christina Koch
 
 ## Agenda
 
