@@ -12,8 +12,6 @@
     - [Novice Python](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aissue+is%3Aopen+label%3A%22Novice+Python%22)
     - [Intermediate](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aissue+is%3Aopen+label%3AIntermediate)
 3. [Proposals](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Aproposal)
-    - [#75](../issues/75) Confirm and close issue.
-    - [#8](../issues/8) Create file of personas and merge in?
 4. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Adiscussion)
 5. Next steps
     - Select moderator for next meeting
