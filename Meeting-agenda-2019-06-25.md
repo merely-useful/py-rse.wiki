@@ -1,4 +1,4 @@
-- Time: [Tuesday, 25 June 2019, Time TBD](https://www.timeanddate.com)
+- Time: [Tuesday, 25 June 2019, 21:30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20190625T2130)
 - Location: https://zoom.us/j/9434606083
 - Moderator: Christina Koch
 - Note taker: Luke Johnston
