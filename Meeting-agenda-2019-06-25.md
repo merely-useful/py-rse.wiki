@@ -1,5 +1,5 @@
 - Time: [Tuesday, 25 June 2019, 21:30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20190625T2130)
-- Location: https://zoom.us/j/9434606083
+- Location: https://zoom.us/j/9434606083 (starting here: https://zoom.us/j/3923408221)
 - Moderator: Christina Koch
 - Note taker: Luke Johnston
 - Apologies: Charlotte Wickham
