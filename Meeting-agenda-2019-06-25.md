@@ -2,7 +2,7 @@
 - Location: https://zoom.us/j/9434606083 (starting here: https://zoom.us/j/3923408221)
 - Moderator: Christina Koch
 - Note taker: Luke Johnston
-- Apologies: Charlotte Wickham
+- Apologies: 
 
 ## Agenda
 
