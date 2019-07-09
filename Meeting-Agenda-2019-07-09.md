@@ -17,3 +17,27 @@
 6. Next steps
     - Select moderator for next meeting
     - (Previous moderators, in reverse chronological order: Jonathan Dursi, Christina Koch, Luke Johnston, Damien Irving, Madeleine Bonsma-Fisher, Greg Wilson)
+
+## Minutes
+
+- Present: Jonathan Dursi, Greg Wilson, Madeleine Bonsma-Fisher, Damien Irving, Charlotte Wickham, Luke Johnston
+- **Novice R**: 
+    - Charlotte has data manipulation PR, Luke and Greg will review
+    - Luke – Reproducibility section is ready to go
+- **Novice Python*:
+    - Madeleine and Sara working on Data Manipulation
+- **Intermediate**:
+    - Damien will assign himself another intermediate lesson
+    - **Action**: Damien will create an issue for a lesson on DOIs for software
+
+- Where should licensing be covered?
+    - Licensing should go in novice material, possibly along with the “can I use this data?” example
+    - There’s already material in the “inclusive.Rmd” section – this can be pulled from and remixed
+    - Licensing is also mentioned under collaboration in novice goals
+    - **Action**: Madeleine will create issue
+
+- Proposal: use a GitHub project board 
+    - passed
+    - Jonathan will create a project board for the repo with 4 columns
+
+- **Action**: Damien to make a proposal around where to put exercises – the large ones will go stand-alone at the end. 
