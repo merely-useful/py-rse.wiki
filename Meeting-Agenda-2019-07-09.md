@@ -24,7 +24,7 @@
 - **Novice R**: 
     - Charlotte has data manipulation PR, Luke and Greg will review
     - Luke – Reproducibility section is ready to go
-- **Novice Python*:
+- **Novice Python**:
     - Madeleine and Sara working on Data Manipulation
 - **Intermediate**:
     - Damien will assign himself another intermediate lesson
