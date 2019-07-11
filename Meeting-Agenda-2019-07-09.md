@@ -40,7 +40,7 @@
     - Licensing is also mentioned under collaboration in novice goals
     - **Action**: Madeleine will create issue
 
-- Proposal: use a GitHub project board 
+- [Proposal](https://github.com/merely-useful/merely-useful.github.io/issues/139): use a GitHub project board 
     - passed
     - **Action**: Jonathan will create a project board for the repo with 4 columns
 
