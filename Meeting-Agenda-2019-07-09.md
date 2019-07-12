@@ -42,7 +42,7 @@
 
 - [Proposal](https://github.com/merely-useful/merely-useful.github.io/issues/139): use a GitHub project board 
     - passed
-    - **Action**: Jonathan will create a project board for the repo with 4 columns
+    - **Action**: Jonathan will create a single project board for the repo with 4 columns
 
 - **Action**: Damien to make a proposal around where to put exercises – the large ones will go stand-alone at the end. 
 
