@@ -2,7 +2,7 @@
 - Location: https://zoom.us/j/9434606083
 - Moderator: Madeleine Bonsma-Fisher
 - Note taker: Greg Wilson
-- Apologies:
+- Apologies: Christina Koch
 
 ## Agenda
 
