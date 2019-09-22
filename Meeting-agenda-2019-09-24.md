@@ -17,6 +17,9 @@
     - [#202](../issues/202): Write in "you"
 5. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Adiscussion+-label%3A%22on+hold%22+):
     - [#207](../issues/207): One thing we might have missed or don't have
+    - [#182](../issues/182): Literate programming in Python... Do we use Jupytext for that? (decide and close related issue [#177](../issues/177))
+    - [#173](../issues/173): Use Anaconda. Decide (seems almost all are in favour given pluses) and close.
+    - [#185](../issues/185): Use Spyder even though not actively maintained? Discuss and close.
 6. Next steps
     - Select moderator for next meeting
     - (Previous moderators, in reverse chronological order: Damien Irving, Madeleine Bonsma-Fisher, Greg Wilson, Charlotte Wickham, Jonathan Dursi, Christina Koch, Luke Johnston)
