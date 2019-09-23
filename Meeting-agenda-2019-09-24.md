@@ -2,7 +2,7 @@
 - Location: https://zoom.us/j/9434606083
 - Moderator: Luke Johnston
 - Note taker: Damien Irving
-- Apologies:
+- Apologies: Greg Wilson
 
 ## Agenda
 
