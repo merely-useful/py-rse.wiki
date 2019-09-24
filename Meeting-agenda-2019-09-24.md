@@ -25,3 +25,12 @@
     - (Previous moderators, in reverse chronological order: Damien Irving, Madeleine Bonsma-Fisher, Greg Wilson, Charlotte Wickham, Jonathan Dursi, Christina Koch, Luke Johnston)
 
 ## Minutes
+
+Attendees: Madeleine, Damien, Luke, Elizabeth, Charlotte, Christina
+
+* Jupytext: The `ipynb` to `.md` conversion functionality will be used in the novice python publishing lessons
+* R lessons: Christina will write the Git lesson for R
+* Intermediate: Luke has started work on the automation lesson, Damien will take configuration. This means the first draft for all sections in the [rse course outline](https://github.com/merely-useful/merely-useful.github.io/blob/book/rse-goals.md) are either complete or actively being worked on.
+* Decisions agreed: Use Anaconda, Jupytext 
+* Decisions deferred: Write in "you" or "we", Spyder vs PyCharm
+* Next moderator: Christina (request to send out email reminders)
