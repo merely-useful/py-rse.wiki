@@ -1,6 +1,6 @@
 - Time: [Tuesday, 8 October 2019, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+Meeting&iso=20191008T21&p1=%3A)
 - Location: https://zoom.us/j/9434606083
-- Moderator: Christina Koch
+- Moderator: Greg Wilson
 - Note taker: Luke Johnston
 - Apologies: 
 
