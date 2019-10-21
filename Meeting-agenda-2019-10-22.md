@@ -15,6 +15,6 @@
 5. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Adiscussion+-label%3A%22on+hold%22+):
 6. Next steps
     - Select moderator for next meeting
-    - (Previous moderators, in reverse chronological order: Luke Johnston, Damien Irving, Madeleine Bonsma-Fisher, Greg Wilson, Charlotte Wickham, Jonathan Dursi)
+    - (Previous moderators, in reverse chronological order: Greg Wilson, Luke Johnston, Damien Irving, Madeleine Bonsma-Fisher)
 
 ## Minutes
