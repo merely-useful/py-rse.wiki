@@ -2,7 +2,7 @@
 - Location: https://zoom.us/j/9434606083
 - Moderator: Joel Ostblom
 - Note taker: Charlotte Wickham
-- Apologies:
+- Apologies: Kate Hertweck
 
 ## Agenda
 
