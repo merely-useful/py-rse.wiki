@@ -1,6 +1,6 @@
 - Time: [Tuesday, 12 November 2019, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20191112T21&p1=1440&ah=1)
 - Location: https://zoom.us/j/9434606083
-- Moderator: Madeleine Bonsma-Fisher
+- Moderator: Joel Ostblom
 - Note taker: Charlotte Wickham
 - Apologies:
 
