@@ -1,5 +1,5 @@
 - Time: [Tuesday, 26 November 2019, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20191126T21&p1=1440&ah=1)
-- Location: https://zoom.us/j/9434606083
+- Location: https://zoom.us/j/8911989380
 - Moderator: Luke Johnston
 - Note taker: Joel Ostblom
 - Apologies: 
