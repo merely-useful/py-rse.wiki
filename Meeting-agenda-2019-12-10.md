@@ -1,8 +1,9 @@
 - Time: [Tuesday, 10 December 2019, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20191210T21&p1=1440&ah=1)
 - Location: https://zoom.us/j/8911989380
 - Moderator: Kate Hertweck
-- Note taker: 
+- Note taker: Luke Johnston
 - Attendees:
+- Apologies: Greg Wilson
 
 ## Agenda
 
