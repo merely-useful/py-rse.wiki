@@ -19,3 +19,25 @@
 6. Next steps
     - Expectations for holiday meetings/workflow?
     - Select moderator for next meeting
+
+## Minutes:
+
+- R development still working away (Luke)
+- No update to Novice Python
+- Regroup for status of Novice materials, especially for Python (ping Greg for this).
+    - Brandeis, Sara would like an update/reorg of what needs doing, where, etc.
+- Recommendation of power law as per Charlotte issue. Go ahead.
+    - Parallel version in Python and R
+    - Analysis to follow through in the RSE book
+- Connectedness, some difficulty in flow.
+    - All agree with order of chapters? No disagreement.
+    - Damien: There will be some small tweaks but otherwise he is done.
+    - Focus on Python first, before moving to R book.
+    - Need someone to do R conversion. Deal with that later?
+    - Broadly, "narrative" scripts for the analysis will stay throughout
+  the book.
+- Next meeting Jan. 7th
+- Damien to finish Python scripts.
+- Brandeis and Sara meet to get updated.
+- Notetaker Charlotte and Kate is moderator.
+- Merry Christmas everyone!!
