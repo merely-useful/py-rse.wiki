@@ -3,7 +3,7 @@
 - Moderator: Kate Hertweck
 - Note taker: Charlotte Wickham
 - Attendees: Brandeis, Luke, Damien, Kate, Elizabeth, Sara, Charlotte, Joel
-- Apologies: 
+- Apologies: Greg
 
 ## Agenda
 
