@@ -45,4 +45,22 @@
 | 15 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | |   
 | 16 | Publishing | `py-rse/publish.Rmd` | @DamienIrving | |  
 
+## Minutes:
+
+- Elizabeth trade for project structure
+    - Kate will send email about process
+- Damien in git advanced to make branch to make a script better
+- Issue 323 and 319
+    - Do chapters have a clear narrative structure? 
+        - Sorta, still in progress
+        - Review the PR to check the narrative
+- Lot of PR are in review 
+    - Resolve these and then give off some to Greg
+- What do we need to do to help ourselves
+    - Sara: Need clarification for bash and scripts
+        - Using directory structure in repo 
+        - We need to create zip file
+        - Link for getting material: http://swcarpentry.github.io/python-novice-inflammation/setup/ 
+- Issue 322:
+    - Switch it around
 
