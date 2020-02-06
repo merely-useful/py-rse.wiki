@@ -33,13 +33,13 @@
 | 3 | Going further with the unix shell  | `py-rse/bash-advanced.Rmd` | @SaraMati | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/326) |
 | 4 | Command line programs | `py-rse/py-scripting.Rmd` | @DamienIrving | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/325) |
 | 5 | Git at the command line | `py-rse/git-cmdline.Rmd` | @cwickham | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/306) |
-| 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @k8hertweck | |  
+| 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @elliewix | |  
 | 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/307)? |
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving |  
 | 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | |   
 | 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/327) | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/327) |
 | 11 | Code style, review and refactor | `py-rse/style.Rmd` | |  
-| 12 | Project structure | `py-rse/project.Rmd` | @elliewix | |  
+| 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | |  
 | 13 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/317) |
 | 14 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | As a branch, almost PR |  
 | 15 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | |   
@@ -49,6 +49,7 @@
 
 - Elizabeth trade for project structure
     - Kate will send email about process
+    - (Change made in table above) 
 - Damien in git advanced to make branch to make a script better
 - Issue 323 and 319
     - Do chapters have a clear narrative structure? 
