@@ -1,4 +1,4 @@
-- Time: [Thursday, 6 February 2020, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20200206T21&p1=1440&ah=1)
+- Time: [Thursday, 20 February 2020, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20200220T21&p1=1440&ah=1)
 - Location: https://zoom.us/j/8911989380
 - Moderator: Kate Hertweck
 - Note taker:
