@@ -26,6 +26,7 @@
 ## Minutes
 
 ### Progress report on Zipf's Law updates
+
 | Chapter | Title | File | Assignee | Progress |
 | ---     | ---   | ---  | ---      | ---      |
 | 1 | Introduction | `py-rse-index.Rmd` | @DamienIrving | DONE |  
@@ -44,3 +45,27 @@
 | 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/317) |
 | 15 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/329) |     
 | 16 | Publishing | `py-rse/publish.Rmd` | @DamienIrving | |  
+
+### Notes
+
+Present:
+-   Charlotte W.
+-   Damien I.
+-   Greg W.
+-   Joel O.
+-   Kate H.
+-   Luke J.
+-   Sara M.
+
+-   Issue #319 (aligning exercises and narratives): resolved enough; closed.
+-   Issue #323 (rewriting headers) resolved; closed.
+-   Issue #328 (figures):
+    -   "Does anyone really geek out on making diagrams?" much head-shaking.
+    -   "Should the person doing the chapter do the rough?"
+        -   Greg W.: include rough screenshots and photos of hand-drawn diagrams.
+        -   Use `git blame` to find the person who asked for the figure.
+-   Kate H.: should we have a checklist (yet) for chapter-complete?
+    -   Not yet.
+-   Kate H.: should we include concept maps in each chapter?
+    -   No one is strongly in favor of diagrammatic, so do point-form.
+-   Persistent LaTeX error :-/
