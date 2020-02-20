@@ -34,7 +34,7 @@
 | 4 | Command line programs | `py-rse/py-scripting.Rmd` | @DamienIrving | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/325) |
 | 5 | Git at the command line | `py-rse/git-cmdline.Rmd` | @cwickham | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/306) |
 | 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @elliewix | |  
-| 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/307)? |
+| 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/307) |
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving |  
 | 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | |   
 | 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/327) | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/327) |
