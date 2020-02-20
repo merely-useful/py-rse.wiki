@@ -17,6 +17,7 @@
     - [Section headers](https://github.com/merely-useful/merely-useful.github.io/issues/323)
 5. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Adiscussion+-label%3A%22on+hold%22+)
     - [Figures](https://github.com/merely-useful/merely-useful.github.io/issues/328)
+    - Set deadline for first working draft? (using Milestone [1](https://github.com/merely-useful/merely-useful.github.io/milestone/1)
     
 6. Next steps
     - Goals for next meeting
@@ -40,8 +41,8 @@
 | 11 | Code style, review and refactor | `py-rse/style.Rmd` | |  
 | 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | |  
 | 13 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/317) |
-| 14 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | As a branch, almost PR |  
+| 14 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/329) |  
 | 15 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | |   
 | 16 | Publishing | `py-rse/publish.Rmd` | @DamienIrving | |  
 
-## Minutes:
+### Minutes:
