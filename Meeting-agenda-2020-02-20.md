@@ -42,5 +42,5 @@
 | 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | |
 | 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | |  
 | 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/317) |
-| 15 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | As a branch, almost PR |     
+| 15 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/329) |     
 | 16 | Publishing | `py-rse/publish.Rmd` | @DamienIrving | |  
