@@ -34,7 +34,7 @@
 | 3 | Going further with the unix shell  | `py-rse/bash-advanced.Rmd` | @SaraMati | [DONE](https://github.com/merely-useful/merely-useful.github.io/pull/326) |
 | 4 | Command line programs | `py-rse/py-scripting.Rmd` | @DamienIrving | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/325) |
 | 5 | Git at the command line | `py-rse/git-cmdline.Rmd` | @cwickham | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/306) |
-| 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @elliewix | |  
+| 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @SaraMati | |  
 | 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/307) |
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving |  
 | 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | |   
