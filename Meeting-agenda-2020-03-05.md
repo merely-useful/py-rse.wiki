@@ -16,6 +16,7 @@
 5. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Adiscussion+-label%3A%22on+hold%22+)
     - [Figures](https://github.com/merely-useful/merely-useful.github.io/issues/328)
     - Set deadline for first working draft? (using Milestone [1](https://github.com/merely-useful/merely-useful.github.io/milestone/1)
+    - Could we reduce the number of novel texts to 3-5 to make it easier to overview output from e.g. `make` ([original comment](https://github.com/merely-useful/merely-useful.github.io/pull/307#discussion_r388425022))?
     
 6. Next steps
     - Goals for next meeting
