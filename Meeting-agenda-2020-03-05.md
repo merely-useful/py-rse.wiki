@@ -30,14 +30,14 @@
 | 1 | Introduction | `py-rse-index.Rmd` | @DamienIrving | DONE |  
 | 2 | Basics of the unix shell | `py-rse/bash-basics.Rmd` | @SaraMati | [DONE](https://github.com/merely-useful/merely-useful.github.io/pull/326) | 
 | 3 | Going further with the unix shell  | `py-rse/bash-advanced.Rmd` | @SaraMati | [DONE](https://github.com/merely-useful/merely-useful.github.io/pull/326) |
-| 4 | Command line programs | `py-rse/py-scripting.Rmd` | @DamienIrving | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/325) |
-| 5 | Git at the command line | `py-rse/git-cmdline.Rmd` | @cwickham | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/306) |
+| 4 | Command line programs | `py-rse/py-scripting.Rmd` | @DamienIrving | [DONE](https://github.com/merely-useful/merely-useful.github.io/pull/325) |
+| 5 | Git at the command line | `py-rse/git-cmdline.Rmd` | @cwickham | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/306) |
 | 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @SaraMati | |  
-| 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/307) |
+| 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/307) |
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving |  
 | 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | |   
-| 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/327) | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/327) |
-| 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson |  
+| 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/327) |
+| 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson |  |
 | 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/331)|
 | 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | |  
 | 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/317) |
