@@ -1,9 +1,9 @@
 - Time: [Thursday, 3 March 2020, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20200305T21&p1=1440&ah=1)
 - Location: https://zoom.us/j/8911989380
 - Moderator: Kate Hertweck
-- Note taker:
-- Attendees: 
-- Apologies:
+- Note taker: Joel
+- Attendees: Kate Joel Luke Charlotte Damian
+- Apologies: Greg
 
 ## Agenda
 
@@ -23,6 +23,16 @@
     - Minute taker for next meeting
 
 ## Minutes
+
+- Luke will review the "Working in teams" chapter
+- Acknowledgements when a substantial amount of the material in a chapter is influence by a certain source will be put at the end of each chapter.
+- Placeholder figures everywhere for now.
+- Draft ready by march 31
+    - Every chapter in progress until next week.
+    - There will be reminders via email slack from Kate
+    - Joel will ping someone if he can't finish the packaging section before next meeting.
+- Joel will reduce the number of texts to 4-5 for our material and 1-2 that we don't work with, but students can explore on their own.
+- Damien will refer to discussion of what to version in already existing chapters (e.g. advice on interim data and images).
 
 ### Progress report on Zipf's Law updates
 
