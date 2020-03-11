@@ -36,7 +36,7 @@
 | 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | DONE |
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/334) | 
 | 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | |   
-| 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/327) |
+| 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | DONE |
 | 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson |  |
 | 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/331)|
 | 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | |  
