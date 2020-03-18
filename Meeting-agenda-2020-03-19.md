@@ -40,7 +40,7 @@
 | 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | DONE |
 | 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson |  |
 | 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/331)|
-| 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | |  
-| 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/317) |
-| 15 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/329) |     
+| 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/341) |  
+| 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | DONE |
+| 15 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | [NEEDS REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/329) |     
 | 16 | Publishing | `py-rse/publish.Rmd` | @DamienIrving | |  
