@@ -49,3 +49,28 @@
 | 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | DONE |
 | 15 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | [NEEDS REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/329) |     
 | 16 | Publishing | `py-rse/publish.Rmd` | @DamienIrving | |  
+
+
+### Minute notes
+
+- Write better README lesson
+    - In favour
+- Teaching shebang
+    - Damien: Original were in, took it out, cause not sure. But probably good to include it.
+    - Put back in scripting lesson
+- Persona names
+    - Resolved. Only use Amira Khan. No parent names though.
+- String formatting.
+    - Resolved. f strings.
+    - Use a label to keep take of this for the novice material
+- Folder structure
+    - Structure found in comment that has "excited" emoji and thumbs up #347
+    - For Python.
+    - Go with `pkg_name/pkg_name/` instead of `bin/`.
+    - Aim to build a package
+
+- **If anyone has time, they can**:
+    - Find FIXMEs or TODOs and start addressing them
+    - How file structure is at start each chapter
+    - Review CI, packaging, error handling
+    - Add images of concepts (just pictures) for those image references names as FIXME
