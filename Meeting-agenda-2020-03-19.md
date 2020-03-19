@@ -37,7 +37,7 @@
 | 2 | Basics of the unix shell | `py-rse/bash-basics.Rmd` | @SaraMati | DONE | 
 | 3 | Going further with the unix shell  | `py-rse/bash-advanced.Rmd` | @SaraMati | DONE |
 | 4 | Command line programs | `py-rse/py-scripting.Rmd` | @DamienIrving | DONE |
-| 5 | Git at the command line | `py-rse/git-cmdline.Rmd` | @cwickham | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/306) |
+| 5 | Git at the command line | `py-rse/git-cmdline.Rmd` | @cwickham | DONE |
 | 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @SaraMati | |  
 | 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | DONE |
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/334) | 
