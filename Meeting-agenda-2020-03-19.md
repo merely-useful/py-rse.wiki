@@ -41,11 +41,11 @@
 | 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @SaraMati | |  
 | 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | DONE |
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/334) | 
-| 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | |   
+| 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | [NEEDS REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/343) |   
 | 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | DONE |
 | 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson |  |
 | 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/331)|
-| 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/341) |  
+| 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | [WAITING FOR #345 & #347](https://github.com/merely-useful/merely-useful.github.io/pull/341) |  
 | 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | DONE |
 | 15 | Continuous integration | `py-rse/ci.Rmd` | @lwjohnst86 | [NEEDS REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/329) |     
 | 16 | Publishing | `py-rse/publish.Rmd` | @DamienIrving | |  
