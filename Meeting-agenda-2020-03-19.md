@@ -14,7 +14,12 @@
         - [CI review](https://github.com/merely-useful/merely-useful.github.io/pull/329)
 3. Overview of progress to date on [other items](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=✓&q=is%3Aissue+is%3Aopen+-label%3A%22on+hold%22+-label%3A%22discussion%22+-label%3A%22proposal%22+-label%3A%22Intermediate%22+-label%3A%22Novice+R%22+-label%3A%22Intermediate%22+-label%3A%22Novice+Python%22)
 4. [Proposals](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Aproposal)
+    - [Documentation](https://github.com/merely-useful/merely-useful.github.io/issues/345)
 5. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Adiscussion+-label%3A%22on+hold%22+)
+    - [Folder hierarchy](https://github.com/merely-useful/merely-useful.github.io/issues/347)
+    - [String formatting](https://github.com/merely-useful/merely-useful.github.io/issues/342)
+    - [Persona names](https://github.com/merely-useful/merely-useful.github.io/issues/340)
+    - [Shebang](https://github.com/merely-useful/merely-useful.github.io/issues/339)
     
 6. Next steps
     - Milestone [1](https://github.com/merely-useful/merely-useful.github.io/milestone/1)
