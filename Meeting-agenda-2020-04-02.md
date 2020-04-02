@@ -1,5 +1,5 @@
 - Time: [Thursday, 2 April 2020, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20200402T21&p1=1440&ah=1)
-- Location: https://zoom.us/j/8911989380
+- Location: https://aarhusuniversity.zoom.us/j/4456133935
 - Moderator: Greg Wilson
 - Note taker:
 - Attendees: 
