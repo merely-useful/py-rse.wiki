@@ -1,8 +1,8 @@
 - Time: [Thursday, 2 April 2020, 21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20200402T21&p1=1440&ah=1)
 - Location: https://aarhusuniversity.zoom.us/j/4456133935
-- Moderator: Greg Wilson
-- Note taker:
-- Attendees: 
+- Moderator: Damien Irving
+- Note taker: Damien Irving
+- Attendees: Damien Irving, Luke Johnston, Charlotte Wickham 
 - Apologies:
 
 ## Agenda
@@ -32,7 +32,7 @@
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving | DONE | 
 | 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/343) |   
 | 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | DONE |
-| 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson |  |
+| 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson | ABOUT TO START |
 | 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/331)|
 | 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/341) |  
 | 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | DONE |
@@ -41,3 +41,15 @@
 
 
 ### Minute notes
+
+* We've missed our end of March deadline for updating all the chapters with the Zipf's Law content, but edits on the outstanding chapters are either in progress or under review, so we should hopefully be done by next meeting
+* One we've hit DONE on every chapter in the table above, we'll need a similar table listing all the minor features and fixes that each chapter needs to be checked for. This will include:
+  * [Exercises](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aissue+is%3Aopen+label%3A%22exercise+review%22)
+  * [Acknowledgements](https://github.com/merely-useful/merely-useful.github.io/issues/332)
+  * [Figures](https://github.com/merely-useful/merely-useful.github.io/issues/328)
+  * Key points
+  * [Current status of the project directory structure and scripts](https://github.com/merely-useful/merely-useful.github.io/issues/310)
+  * [Heading format/levels](https://github.com/merely-useful/merely-useful.github.io/issues/323)
+  * [Tense](https://github.com/merely-useful/merely-useful.github.io/issues/202)
+* Those people who aren't involved in the final tidy up of the intermediate Python volume can probably resume work on the novice Python (now that we've established what Python concepts are and are not covered in the intermediate volume) or intermediate R (now that we've established Zipf's Law as the intermediate data analysis problem to focus on) volumes.
+  * ACTION: Damien to ask who is interested in working on novice Python or intermediate R, to get a sense of whether we possibly need to bring some more people into the project to help
