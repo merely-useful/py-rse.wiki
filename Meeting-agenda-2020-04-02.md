@@ -53,3 +53,5 @@
   * [Tense](https://github.com/merely-useful/merely-useful.github.io/issues/202)
 * Those people who aren't involved in the final tidy up of the intermediate Python volume can probably resume work on the novice Python (now that we've established what Python concepts are and are not covered in the intermediate volume) or intermediate R (now that we've established Zipf's Law as the intermediate data analysis problem to focus on) volumes.
   * ACTION: Damien to ask who is interested in working on novice Python or intermediate R, to get a sense of whether we possibly need to bring some more people into the project to help
+
+NEXT MEETING: Should be 1 hour earlier to account for the fact that daylight savings has now started in many places in the Northern Hemisphere.
