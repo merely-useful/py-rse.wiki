@@ -29,7 +29,7 @@
 | 5 | Git at the command line | `py-rse/git-cmdline.Rmd` | @cwickham | DONE |
 | 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @DamienIrving | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/349) |  
 | 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | DONE |
-| 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving | [DONE](https://github.com/merely-useful/merely-useful.github.io/pull/334) | 
+| 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving | DONE | 
 | 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/343) |   
 | 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | DONE |
 | 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson |  |
