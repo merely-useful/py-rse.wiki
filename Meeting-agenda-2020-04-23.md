@@ -20,8 +20,9 @@
 >   * [Current status of the project directory structure and scripts?](https://github.com/merely-useful/merely-useful.github.io/issues/310)
 >   * [Heading format/levels?](https://github.com/merely-useful/merely-useful.github.io/issues/323)
 >   * [First or second person?](https://github.com/merely-useful/merely-useful.github.io/issues/202)
->   * Setup?
+>   * [Setup?](https://github.com/merely-useful/merely-useful.github.io/issues/305)
 >   * Zipf's Law narrative consistency 
+>   * [f-strings](https://github.com/merely-useful/merely-useful.github.io/issues/342)
 
 > Each item with a question mark needs to be discussed at this meeting
 > because we haven't settled on exactly what is required.
