@@ -15,7 +15,7 @@
 > This will include:
 >   * [Exercises](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aissue+is%3Aopen+label%3A%22exercise+review%22)
 >   * [Acknowledgements?](https://github.com/merely-useful/merely-useful.github.io/issues/332)
->   * [Figures?](https://github.com/merely-useful/merely-useful.github.io/issues/328)
+>   * [Figures?](https://github.com/merely-useful/merely-useful.github.io/issues/328) (How complete do they need to be at this stage?)
 >   * Key points
 >   * [Current status of the project directory structure and scripts?](https://github.com/merely-useful/merely-useful.github.io/issues/310)
 >   * [Heading format/levels?](https://github.com/merely-useful/merely-useful.github.io/issues/323)
