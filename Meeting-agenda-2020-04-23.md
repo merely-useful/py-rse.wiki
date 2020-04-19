@@ -1,19 +1,34 @@
 - Time: [Thursday, 23 April 2020, 20:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20200423T20&p1=1440&ah=1)
 - Location: https://zoom.us/j/6047493418
-- Moderator:
+- Moderator: Damien Irving
 - Note taker:
 - Attendees: 
 - Apologies:
 
 ## Agenda
 
-1. Overview of progress to date on sections of content:
-    - [Novice R](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=✓&q=is%3Aissue+is%3Aopen+-label%3A%22on+hold%22+-label%3A%22discussion%22+-label%3A%22proposal%22+label%3A%22Novice+R%22+): all on hold
-    - [Novice Python](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=✓&q=is%3Aissue+is%3Aopen+-label%3A%22on+hold%22+-label%3A%22discussion%22+-label%3A%22proposal%22+label%3A%22Novice+Python%22+): all on hold
-    - [Intermediate](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=✓&q=is%3Aissue+is%3Aopen+-label%3A%22on+hold%22+-label%3A%22discussion%22+-label%3A%22proposal%22+label%3A%22Intermediate%22+): current focus of our efforts, specifically the chapter assignments in the table below
-3. Overview of progress to date on [other items](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=✓&q=is%3Aissue+is%3Aopen+-label%3A%22on+hold%22+-label%3A%22discussion%22+-label%3A%22proposal%22+-label%3A%22Intermediate%22+-label%3A%22Novice+R%22+-label%3A%22Intermediate%22+-label%3A%22Novice+Python%22)
-4. [Proposals](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aopen+is%3Aissue+label%3Aproposal)
-5. [Discussion items](https://github.com/merely-useful/merely-useful.github.io/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Adiscussion+-label%3A%22on+hold%22+)
+1. Python RSE
+
+> Now that we've hit DONE on every chapter in the table below,
+> we need to do a sweep of all the chapters to complete any 
+> outstanding FIXME's and to ensure consistent formatting across chapters.
+> This will include:
+>   * [Exercises](https://github.com/merely-useful/merely-useful.github.io/issues?q=is%3Aissue+is%3Aopen+label%3A%22exercise+review%22)
+>   * [Acknowledgements?](https://github.com/merely-useful/merely-useful.github.io/issues/332)
+>   * [Figures?](https://github.com/merely-useful/merely-useful.github.io/issues/328)
+>   * Key points
+>   * [Current status of the project directory structure and scripts?](https://github.com/merely-useful/merely-useful.github.io/issues/310)
+>   * [Heading format/levels?](https://github.com/merely-useful/merely-useful.github.io/issues/323)
+>   * [First or second person?](https://github.com/merely-useful/merely-useful.github.io/issues/202)
+>   * Setup?
+>   * Zipf's Law narrative consistency 
+
+> Each item with a question mark needs to be discussed at this meeting
+> because we haven't settled on exactly what is required.
+
+2. R RSE
+
+3. Novice Python
 
 ## Progress report on Zipf's Law updates
 
