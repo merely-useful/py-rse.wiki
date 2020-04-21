@@ -43,9 +43,9 @@
 | 6 | Advanced Git | `py-rse/git-advanced.Rmd` | @DamienIrving | [READY FOR REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/349) |  
 | 7 | Automating Analyses | `py-rse/automate.Rmd` | @joelostblom | DONE |
 | 8 | Program configuration | `py-rse/configuration.Rmd` | @DamienIrving | DONE | 
-| 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/343) |   
+| 9 | Error handling | `py-rse/errors.Rmd` | @joelostblom | DONE |   
 | 10 | Working in teams | `py-rse/teams.Rmd` | @k8hertweck | DONE |
-| 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson | [UNDER REVIEW](https://github.com/merely-useful/merely-useful.github.io/pull/351) |
+| 11 | Code style, review and refactor | `py-rse/style.Rmd` | @gvwilson | DONE |
 | 12 | Project structure | `py-rse/project.Rmd` | @k8hertweck | [IN PROGRESS](https://github.com/merely-useful/merely-useful.github.io/pull/331)|
 | 13 | Python packaging | `py-rse/package-py.Rmd` | @joelostblom | DONE |  
 | 14 | Correctness | `py-rse/correct.Rmd` | @lwjohnst86 | DONE |
