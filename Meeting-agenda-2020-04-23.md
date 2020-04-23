@@ -17,7 +17,7 @@
 >   * [Acknowledgements?](https://github.com/merely-useful/merely-useful.github.io/issues/332)
 >   * [Figures?](https://github.com/merely-useful/merely-useful.github.io/issues/328) (How complete do they need to be at this stage?)
 >   * Key points
->   * [Current status of the project directory structure and scripts?](https://github.com/merely-useful/merely-useful.github.io/issues/310)
+>   * [Current status of the project directory structure and scripts?](https://github.com/merely-useful/merely-useful.github.io/issues/310) [#363](https://github.com/merely-useful/merely-useful.github.io/pull/363)
 >   * [Heading format/levels?](https://github.com/merely-useful/merely-useful.github.io/issues/323)
 >   * [First or second person?](https://github.com/merely-useful/merely-useful.github.io/issues/202)
 >   * [Setup?](https://github.com/merely-useful/merely-useful.github.io/issues/305)
