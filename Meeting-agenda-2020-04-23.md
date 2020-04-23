@@ -1,8 +1,8 @@
 - Time: [Thursday, 23 April 2020, 20:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20200423T20&p1=1440&ah=1)
 - Location: https://zoom.us/j/6047493418
 - Moderator: Damien Irving
-- Note taker:
-- Attendees: 
+- Note taker: Luke Johnston
+- Attendees: Greg, Joel, Damien, Sara, Luke, Charlotte
 - Apologies:
 
 ## Agenda
@@ -54,4 +54,21 @@
 
 
 ## Minutes
+
+- Assign out exercises, add more to chapters.
+- Move acknowledgements to one section, near beginning. Greg will take it.
+- Deal with git history and change timestamps? Greg will look into it (#364)
+- #363 PR: Add tree to end, start of chapters? For each chapter or no? 
+    - Prefer end of chapter whenever tree is changed.
+- Headings: Topic ending rather than question approach.
+- "you" vs "we": More focus on we rather than you, especially in context of actually doing it together.
+- Setup #305: Maybe put in appendix? Or only in online version? 
+    - Actually, point to Carpentries or some other more frequently updated resource.
+- f.string: Assign Greg to it.
+- Greg will run through the whole thing as a first pass for editing, preferably in May.
+- For diagrams, set up templates or something. 
+    - Luke will look into it (maybe use draw.io or graphviz or whatever).
+    - Need pdf and svg for print and online.
+- We need cover images!
+
 
