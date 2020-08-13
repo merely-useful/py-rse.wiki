@@ -1,4 +1,4 @@
-- Time: Thursday, 13 August 2020, 20:30 UTC
+- Time: [Thursday, 13 August 2020, 20:30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Merely+Useful+meeting&iso=20200813T2030&p1=1440&ah=1)
 - Location: https://zoom.us/j/6047493418
 - Moderator: 
 - Note taker: 
