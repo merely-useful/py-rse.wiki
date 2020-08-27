@@ -4,7 +4,7 @@
 -   Kate Hertweck
 -   Damien Irving
 -   Luke Johnston
--   Joel Ostblom
+-   ~Joel Ostblom~
 -   Charlotte Wickham
 -   Greg Wilson
 
