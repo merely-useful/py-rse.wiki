@@ -43,7 +43,7 @@
         -   RC: leave code in GitHub w/ link
 
 To do:
--   Get reviewer names to RC
+-   Get reviewer names to RC (see [#455](https://github.com/merely-useful/merely-useful.github.io/issues/455))
 -   Finalize learning objectives and key points
 -   Check figure quality in PDF and online
 -   Exercises
